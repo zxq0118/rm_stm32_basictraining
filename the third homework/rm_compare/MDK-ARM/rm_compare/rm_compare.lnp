@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"rm_compare\startup_stm32f103xb.o"
+"rm_compare\main.o"
+"rm_compare\gpio.o"
+"rm_compare\usart.o"
+"rm_compare\stm32f1xx_it.o"
+"rm_compare\stm32f1xx_hal_msp.o"
+"rm_compare\stm32f1xx_hal_gpio_ex.o"
+"rm_compare\stm32f1xx_hal_uart.o"
+"rm_compare\stm32f1xx_hal.o"
+"rm_compare\stm32f1xx_hal_rcc.o"
+"rm_compare\stm32f1xx_hal_rcc_ex.o"
+"rm_compare\stm32f1xx_hal_gpio.o"
+"rm_compare\stm32f1xx_hal_dma.o"
+"rm_compare\stm32f1xx_hal_cortex.o"
+"rm_compare\stm32f1xx_hal_pwr.o"
+"rm_compare\stm32f1xx_hal_flash.o"
+"rm_compare\stm32f1xx_hal_flash_ex.o"
+"rm_compare\stm32f1xx_hal_exti.o"
+"rm_compare\system_stm32f1xx.o"
+--strict --scatter "rm_compare\rm_compare.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rm_compare.map" -o rm_compare\rm_compare.axf
