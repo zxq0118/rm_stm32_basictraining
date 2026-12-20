@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"rm_lm75a\startup_stm32f103xb.o"
+"rm_lm75a\main.o"
+"rm_lm75a\gpio.o"
+"rm_lm75a\i2c.o"
+"rm_lm75a\usart.o"
+"rm_lm75a\stm32f1xx_it.o"
+"rm_lm75a\stm32f1xx_hal_msp.o"
+"rm_lm75a\lm75a.o"
+"rm_lm75a\stm32f1xx_hal_gpio_ex.o"
+"rm_lm75a\stm32f1xx_hal_i2c.o"
+"rm_lm75a\stm32f1xx_hal.o"
+"rm_lm75a\stm32f1xx_hal_rcc.o"
+"rm_lm75a\stm32f1xx_hal_rcc_ex.o"
+"rm_lm75a\stm32f1xx_hal_gpio.o"
+"rm_lm75a\stm32f1xx_hal_dma.o"
+"rm_lm75a\stm32f1xx_hal_cortex.o"
+"rm_lm75a\stm32f1xx_hal_pwr.o"
+"rm_lm75a\stm32f1xx_hal_flash.o"
+"rm_lm75a\stm32f1xx_hal_flash_ex.o"
+"rm_lm75a\stm32f1xx_hal_exti.o"
+"rm_lm75a\stm32f1xx_hal_uart.o"
+"rm_lm75a\system_stm32f1xx.o"
+--strict --scatter "rm_LM75A\rm_LM75A.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rm_LM75A.map" -o rm_LM75A\rm_LM75A.axf

@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"rm_w25q64\startup_stm32f103xb.o"
+"rm_w25q64\w25q64.o"
+"rm_w25q64\main.o"
+"rm_w25q64\gpio.o"
+"rm_w25q64\dma.o"
+"rm_w25q64\spi.o"
+"rm_w25q64\usart.o"
+"rm_w25q64\stm32f1xx_it.o"
+"rm_w25q64\stm32f1xx_hal_msp.o"
+"rm_w25q64\stm32f1xx_hal_gpio_ex.o"
+"rm_w25q64\stm32f1xx_hal_spi.o"
+"rm_w25q64\stm32f1xx_hal.o"
+"rm_w25q64\stm32f1xx_hal_rcc.o"
+"rm_w25q64\stm32f1xx_hal_rcc_ex.o"
+"rm_w25q64\stm32f1xx_hal_gpio.o"
+"rm_w25q64\stm32f1xx_hal_dma.o"
+"rm_w25q64\stm32f1xx_hal_cortex.o"
+"rm_w25q64\stm32f1xx_hal_pwr.o"
+"rm_w25q64\stm32f1xx_hal_flash.o"
+"rm_w25q64\stm32f1xx_hal_flash_ex.o"
+"rm_w25q64\stm32f1xx_hal_exti.o"
+"rm_w25q64\stm32f1xx_hal_uart.o"
+"rm_w25q64\system_stm32f1xx.o"
+--strict --scatter "rm_w25q64\rm_w25q64.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rm_w25q64.map" -o rm_w25q64\rm_w25q64.axf
